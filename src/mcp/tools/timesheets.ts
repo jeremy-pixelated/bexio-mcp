@@ -1,7 +1,7 @@
 /**
  * MCP tools for the timesheets domain: timesheets and timesheet statuses.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import type { BexioClient } from '../../client/index.js';
 import type { TimesheetsApi, TimesheetCreate, TimesheetUpdate } from '../../client/resources/timesheets.js';

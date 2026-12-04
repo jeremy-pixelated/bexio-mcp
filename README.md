@@ -11,7 +11,7 @@
 
 You need:
 
-- [Node.js 18 or newer](https://nodejs.org/) — check with `node --version`
+- [Node.js 20.19 or newer](https://nodejs.org/) — check with `node --version`
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) — or choose [another MCP client](docs/integrations/README.md)
 - A bexio Personal Access Token (PAT) from [developer.bexio.com/pat](https://developer.bexio.com/pat)
 

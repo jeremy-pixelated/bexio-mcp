@@ -1,7 +1,7 @@
 /**
  * MCP tools for the quotes domain (sales documents, `/2.0/kb_offer`).
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import { documentResult } from '../binary.js';
 import type { QuoteCopy, QuoteCreate, QuoteUpdate } from '../../client/resources/quotes.js';

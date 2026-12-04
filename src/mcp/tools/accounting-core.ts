@@ -2,7 +2,7 @@
  * MCP tools for the core accounting domain: accounts, account groups, calendar
  * years, business years, vat periods, taxes and the accounting journal.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import {
   defineTool,
   InvalidToolArgumentsError,

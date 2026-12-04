@@ -8,7 +8,7 @@
  * - write modes reject (or hide) writes outside the configured safety policy
  * - tools can be filtered by functional group
  */
-import { z, type ZodRawShape } from 'zod';
+import { z, type ZodRawShape } from 'zod/v3';
 import type { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import type { BexioClient } from '../client/index.js';
 import { BexioApiError, BexioNetworkError, BexioRateLimitError } from '../client/errors.js';

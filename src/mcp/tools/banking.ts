@@ -1,7 +1,7 @@
 /**
  * MCP tools for the banking domain: bank accounts and bank payments.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, requireArg, unknownAction } from '../registry.js';
 import type { PaymentCreate, PaymentUpdate } from '../../client/resources/banking.js';
 

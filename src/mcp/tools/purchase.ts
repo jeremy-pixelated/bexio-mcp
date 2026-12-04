@@ -2,7 +2,7 @@
  * MCP tools for the purchase domain: bills, expenses, purchase orders and
  * outgoing payments.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, unknownAction } from '../registry.js';
 import type { BexioClient } from '../../client/index.js';
 import type {

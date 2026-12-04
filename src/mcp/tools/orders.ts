@@ -2,7 +2,7 @@
  * MCP tools for the orders domain: sales orders (incl. recurring-order
  * repetitions and derived documents) and delivery notes.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import { documentResult } from '../binary.js';
 import type {

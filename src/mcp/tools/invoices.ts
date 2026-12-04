@@ -1,7 +1,7 @@
 /**
  * MCP tools for the invoices domain: invoices, invoice payments and invoice reminders.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, requireArg, searchCriteriaSchema, listParamsShape, unknownAction } from '../registry.js';
 import { documentResult } from '../binary.js';
 import type { BexioClient } from '../../client/index.js';

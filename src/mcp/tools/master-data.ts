@@ -3,7 +3,7 @@
  * titles, countries, languages, units, payment types, business activities,
  * communication types) and the company profile.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import {
   defineTool,
   requireArg,

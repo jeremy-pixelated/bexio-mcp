@@ -1,7 +1,7 @@
 /**
  * MCP tools for the projects domain: projects, milestones and work packages.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import type {
   MilestoneCreate,
