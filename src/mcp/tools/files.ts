@@ -4,7 +4,7 @@
  */
 import { readFile } from 'node:fs/promises';
 import { basename } from 'node:path';
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import { documentResult } from '../binary.js';
 import type { BexioClient } from '../../client/index.js';

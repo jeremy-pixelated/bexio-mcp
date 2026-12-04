@@ -1,7 +1,7 @@
 /**
  * MCP tools for the items domain: items (articles), stock locations and stock areas.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import { ItemsApi, StockApi, type ItemCreate, type ItemUpdate } from '../../client/resources/items.js';
 import type { BexioClient } from '../../client/index.js';

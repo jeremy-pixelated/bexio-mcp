@@ -1,7 +1,7 @@
 /**
  * MCP tools for the org domain: notes, tasks and user management.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import type { BexioClient } from '../../client/index.js';
 import type {

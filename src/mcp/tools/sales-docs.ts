@@ -2,7 +2,7 @@
  * MCP tools for sales document sub-resources: positions, comments,
  * document settings and document templates.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, requireArg, unknownAction } from '../registry.js';
 import type { BexioClient } from '../../client/index.js';
 import type {

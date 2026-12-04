@@ -2,7 +2,7 @@
  * MCP tools for the contacts domain: contacts, contact relations, contact
  * groups, contact sectors and additional addresses.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { defineTool, listParamsShape, requireArg, searchCriteriaSchema, unknownAction } from '../registry.js';
 import {
   AdditionalAddressesApi,
