@@ -31,7 +31,7 @@ MCP server and typed client for the bexio API. This fork leads. Its upstream is 
 
 ### Why a tag is a release
 
-A version tag starts the release workflow. It builds and pushes the image to the registry and publishes the package. So tagging is releasing: get the owner's approval of the exact image first, and scan that image, not the source tree. CI alone builds without pushing.
+A version tag starts the release workflow. It builds and pushes the image to the registry and creates the GitHub release. So tagging is releasing: get the owner's approval of the exact image first, and scan that image, not the source tree. CI alone builds without pushing.
 
 ### Tests
 

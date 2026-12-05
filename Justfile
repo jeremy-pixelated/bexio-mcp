@@ -3,9 +3,9 @@
 # Release flow:
 #   just bump minor     # 0.3.0 -> 0.4.0 in package.json + src/version.ts, committed
 #   git push            # get the release commit onto origin/main (CI must pass)
-#   just tag            # tag v<version> and push it -> GitHub Actions builds the
-#                       # Docker image (GHCR), creates the GitHub release and
-#                       # publishes to npm (when NPM_TOKEN is configured)
+#   just tag            # tag v<version> and push it -> GitHub Actions verifies the
+#                       # tag, builds and pushes the Docker image (GHCR) and
+#                       # creates the GitHub release
 
 set windows-shell := ["powershell.exe", "-NoLogo", "-Command"]
 
