@@ -359,7 +359,7 @@ With [just](https://github.com/casey/just): `just check` runs the full gate, `ju
 
 ### Releasing
 
-Releases are tag-driven: pushing `vX.Y.Z` triggers the release workflow, which verifies the tag against `package.json`, runs the full gate, pushes the multi-arch Docker image to `ghcr.io/nolen-ai/bexio-mcp` (`latest`, `X.Y`, `X.Y.Z`), creates the GitHub release with generated notes, and publishes to npm when the `NPM_TOKEN` secret is configured.
+Releases are tag-driven: pushing `vX.Y.Z` triggers the release workflow, which verifies the tag against `package.json`, runs the full gate, pushes the multi-arch Docker image to `ghcr.io/nolen-ai/bexio-mcp` (`latest`, `X.Y`, `X.Y.Z`), and creates the GitHub release with generated notes.
 
 ```bash
 just bump minor   # bump package.json + src/version.ts, commit "Release vX.Y.Z"
